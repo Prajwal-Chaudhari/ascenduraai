@@ -30,7 +30,7 @@ export const CreateEditPage = () => {
   }, [interviewId]);
 
   return (
-    <div className="my-4 flex-col w-full">
+    <div className="my-4 flex-col w-full bg-black text-black">
       <FormMockInterview initialData={interview} />
     </div>
   );

@@ -26,7 +26,7 @@ export const CustomBreadCrumb = ({
             href="/"
             className="flex items-center justify-center hover:text-emerald-500"
           >
-            <Home className="w-3 h-3 mr-2" />
+            <Home className="w-3 h-3 mr-2 text-black" />
             Home
           </BreadcrumbLink>
         </BreadcrumbItem>

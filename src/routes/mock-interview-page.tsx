@@ -55,7 +55,7 @@ export const MockInterviewPage = () => {
   }
 
   return (
-    <div className="flex flex-col w-full gap-8 py-5">
+    <div className="flex flex-col w-full gap-8 py-5 bg-black text-white">
       <CustomBreadCrumb
         breadCrumbPage="Start"
         breadCrumpItems={[
@@ -68,13 +68,13 @@ export const MockInterviewPage = () => {
       />
 
       <div className="w-full">
-        <Alert className="bg-sky-100 border border-sky-200 p-4 rounded-lg flex items-start gap-3">
-          <Lightbulb className="h-5 w-5 text-sky-600" />
+        <Alert className="bg-gray-800 border border-gray-700 p-4 rounded-lg flex items-start gap-3 text-white">
+          <Lightbulb className="h-5 w-5 text-yellow-400" />
           <div>
-            <AlertTitle className="text-sky-800 font-semibold">
+            <AlertTitle className="text-white font-semibold">
               Important Note
             </AlertTitle>
-            <AlertDescription className="text-sm text-sky-700 mt-1 leading-relaxed">
+            <AlertDescription className="text-sm text-white mt-1 leading-relaxed">
               Press "Record Answer" to begin answering the question. Once you
               finish the interview, you&apos;ll receive feedback comparing your
               responses with the ideal answers.

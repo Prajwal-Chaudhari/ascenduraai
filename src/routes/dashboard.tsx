@@ -51,14 +51,14 @@ export const Dashboard = () => {
 
   return (
     <>
-      <div className="flex w-full items-center justify-between">
+      <div className="flex w-full items-center justify-between bg-black text-white p-4">
         {/* headings */}
         <Headings
           title="Dashboard"
           description="Create and start you AI Mock interview"
         />
         <Link to={"/generate/create"}>
-          <Button size={"sm"}>
+          <Button size={"sm"} className="text-white bg-gray-800 hover:bg-gray-900">
             <Plus /> Add New
           </Button>
         </Link>
@@ -77,24 +77,24 @@ export const Dashboard = () => {
             <InterviewPin key={interview.id} interview={interview} />
           ))
         ) : (
-          <div className="md:col-span-3 w-full flex flex-grow items-center justify-center h-96 flex-col">
+          <div className="md:col-span-3 w-full flex flex-grow items-center justify-center h-96 flex-col bg-black text-white">
             <img
               src="/assets/svg/not-found.svg"
               className="w-44 h-44 object-contain"
               alt=""
             />
 
-            <h2 className="text-lg font-semibold text-muted-foreground">
+            <h2 className="text-lg font-semibold text-white">
               No Data Found
             </h2>
 
-            <p className="w-full md:w-96 text-center text-sm text-neutral-400 mt-4">
+            <p className="w-full md:w-96 text-center text-sm text-white mt-4">
               There is no available data to show. Please add some new mock
               interviews
             </p>
 
             <Link to={"/generate/create"} className="mt-4">
-              <Button size={"sm"}>
+              <Button size={"sm"} className="text-white bg-gray-800 hover:bg-gray-900">
                 <Plus className="min-w-5 min-h-5 mr-1" />
                 Add New
               </Button>
